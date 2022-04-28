@@ -1,1 +1,2 @@
-Welcome to the Expediente-Medico wiki!
+Seleccione la documentación en su idioma de preferencia.
+
