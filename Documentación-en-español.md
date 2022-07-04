@@ -30,3 +30,7 @@ WinForms
 Git y Trello
 ## Librerias
 PDFSharp y Acroforms
+# Requerimientos de uso
+* Debe tener la aplicación Adobe Acrobat Reader DC instalada en su computador. Aquí un enlace para descargarla: [https://get.adobe.com/es/reader/](https://get.adobe.com/es/reader/)
+* Solo es compatible con el sistema operativo Windows
+* Debe tener instalado el .Net Framework 4.7.2 o versiones posteriores
